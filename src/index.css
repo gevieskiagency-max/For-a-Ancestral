@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #090E0B;
+  --color-canopy: #0F1812;
+  --color-earth: #161D17;
+  --color-cacao: #1C1713;
+  --color-parchment: #F6F1E7;
+  --color-ivory: #F2ECE1;
+  --color-stone-muted: #B4AA99;
+  --color-gold: #D99B26;
+  --color-gold-bright: #E8B145;
+  --color-terracotta: #B4532A;
+  --color-forest: #1E4D35;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #090E0B;
+    color: #F2ECE1;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle atmospheric gradient utilities */
+.ancestral-hairline {
+  border-color: rgba(217, 155, 38, 0.2);
+}
+
+.ancestral-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(217, 155, 38, 0.45) 50%,
+    transparent 100%
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid #E8B145;
+  outline-offset: 2px;
+}

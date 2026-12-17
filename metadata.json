@@ -1,0 +1,6 @@
+{
+  "name": "Força Ancestral — Origem, Conexão e Expansão",
+  "description": "Central digital oficial do ecossistema Força Ancestral: cultura da floresta, entrevistas, branding, Cacau Dance e comunidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
